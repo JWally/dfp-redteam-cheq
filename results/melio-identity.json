@@ -1,0 +1,77 @@
+{
+  "target": "https://melio.com/",
+  "FORGE_DUID": "9.1796174470412.4yMY4uk5j6E",
+  "FORGE_SUID": "9.1796174470412.Ymwge0skJoc",
+  "ctBeacons": [
+    {
+      "uvid": "82ab2a20-86c5-46d2-b241-5067edbe2bf8",
+      "duid": "9.1796174470412.4yMY4uk5j6E",
+      "suid": "9.1796174470412.Ymwge0skJoc",
+      "sid": "1.1796174474426.oSFeLul7VNJMIJI9",
+      "ch": "cheq4ppc",
+      "id": "9509"
+    }
+  ],
+  "cookies": [
+    {
+      "name": "_cq_duid",
+      "value": "9.1796174470412.4yMY4uk5j6E",
+      "domain": "melio.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cq_suid",
+      "value": "9.1796174470412.Ymwge0skJoc",
+      "domain": "melio.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cq_duid",
+      "value": "9.1796174470412.4yMY4uk5j6E",
+      "domain": ".melio.com",
+      "path": "/",
+      "expires": 1804058474,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cq_suid",
+      "value": "9.1796174470412.Ymwge0skJoc",
+      "domain": ".melio.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cq_session",
+      "value": "1.1796174474426.oSFeLul7VNJMIJI9.1796174474425",
+      "domain": ".melio.com",
+      "path": "/",
+      "expires": 1830734474.426442,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_cq_s",
+      "value": "0052ba4d0de6e79c49b16679e22e4633.UTinwKE9NuaIxzcx:++TdezPxpNwBovJBWus7nTet7nqiyY9fhr7h2xOARBGX9gBX9r0Ea+jnZ159DmgXxvCsr9Hzkryru3kqQmfcqsvAkHRhJhGaDcENhaedgx8Zj0DHOSXDOnpheyvZ9froKK1gGy4GGIrvXbvBKzD7B7Qwpotu6wKwYTSGBQAwgLCabsbjvIcZUGZgYMY2IIc2MCBE5Ar+LIITO7Tp2sBUlIABbP+q8SGyi0KJOsYSyiOSAxpexKMFKqEC8lqqlaUUpYqVvLhd8lVrBYDPTQgSaQZO/YIBNZNQNdGv4dTjq4d1vg==:1YK1lTAc2GhSPQw7y8Z8nA==",
+      "domain": ".melio.com",
+      "path": "/",
+      "expires": 1796779275,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ]
+}

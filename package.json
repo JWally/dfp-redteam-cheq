@@ -1,0 +1,10 @@
+{
+  "name": "dfp-redteam-cheq",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CHEQ (Go-to-Market Security) live red-team: engine XOR-214+b64 obfuscation decoded, `_cq_duid`/`_cq_suid` identity forged + shipped verbatim, Invalid_Users verdict signalled to Bing/Meta from a clean run — on melio.com/newcastle/vivint (2026-12-01)",
+  "scripts": {},
+  "dependencies": {
+    "playwright": "^1.64.0"
+  }
+}
