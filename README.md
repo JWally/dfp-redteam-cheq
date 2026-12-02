@@ -42,6 +42,13 @@ Cookies set by the d engine: `_cq_duid` (device id), `_cq_suid` (user id),
    patching the sensor flips what gets reported.)
 4. **Fresh `uvid` per session** (client UUID-ish) rides alongside the forged
    duid/suid; `ch=cheq4ppc`, `ag=4270235709`, `hl=2`, `op=0` context params.
+5. **The analytics event stream is full plaintext (live capture).** Hooking
+   `unescape`/`btoa`/`JSON.stringify` shows CHEQ builds an Amplitude-style
+   event (`library: amplitude-js 5.2.2`) with a **client-minted `device_id`**
+   (`d2c03ea9-…-d03aR`), `session_id` (client epoch), `event_type: "Loaded a
+   Page"`, os/version/device-model/language, full page URL/title — i.e. the
+   client-side identity+analytics payload is readable end to end and the
+   device id is mintable (matches the forged-cookie result).
 
 ## Why this matters vs the other DFP repos
 
