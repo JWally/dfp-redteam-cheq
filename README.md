@@ -241,3 +241,4 @@ Requires `node` + `playwright` (+ chromium).
 
 - `README.md` (this file)
 - `CHEQ_LIVE_2026_12_01.md`
+- **Deep static RE companion (2026-12-05):** [`DEEP_STATIC_RE_2026_12_05.md`](DEEP_STATIC_RE_2026_12_05.md)
